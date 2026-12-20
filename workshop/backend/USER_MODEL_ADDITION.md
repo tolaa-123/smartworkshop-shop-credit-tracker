@@ -1,0 +1,1 @@
+The supplied `app/Models/User.php` is a complete example model for the Laravel API module. If your existing Laravel project has a customized User model, merge the `HasApiTokens` trait, `shops()` relationship, `phone` field, verification timestamps, and hashed-password cast rather than blindly replacing unrelated project-specific methods.
